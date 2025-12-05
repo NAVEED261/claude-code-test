@@ -1,0 +1,88 @@
+# AI in K-12 Classroom Efficiency Research Paper
+# Generated: 2025-12-05
+
+# Reference Management
+*.bib.bak
+*.bib~
+*-blx.bib
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.toc
+*.lot
+*.lof
+
+# Zotero/Mendeley
+.zotero/
+.mendeley/
+*.ris~
+*.enl~
+
+# Markdown Editors
+.obsidian/
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS Generated
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Temporary Files
+*.tmp
+*.temp
+*.cache
+*.backup
+
+# Build/Export Artifacts
+*.pdf~
+*.docx~
+*.html~
+/build/
+/dist/
+/output/
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+*.key
+*.crt
+*.pem
+credentials.json
+
+# Node.js (if using any markdown processors)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+
+# Python (if using any scripts)
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.Python
+
+# LaTeX intermediates (if exporting to LaTeX)
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.pdfsync
+
+# Paper drafts (keep only final versions in git)
+*-draft-*.md
+*-v[0-9]*.md
+*-backup-*.md

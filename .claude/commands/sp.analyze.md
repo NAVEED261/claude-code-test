@@ -1,5 +1,5 @@
 ---
-description: Perform a non-destructive cross-artifact consistency and quality analysis across spec.md, plan.md, and tasks.md after task generation.
+description: Task generation ke baad spec.md, plan.md, aur tasks.md ke darmiyan non-destructive cross-artifact consistency aur quality analysis karo.
 ---
 
 ## User Input

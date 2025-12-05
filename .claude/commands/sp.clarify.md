@@ -1,5 +1,5 @@
 ---
-description: Identify underspecified areas in the current feature spec by asking up to 5 highly targeted clarification questions and encoding answers back into the spec.
+description: Current feature spec mein underspecified areas identify karo 5 tak highly targeted clarification questions pooch kar aur answers ko spec mein encode karo.
 ---
 
 ## User Input

@@ -1,5 +1,5 @@
 ---
-description: Execute the implementation planning workflow using the plan template to generate design artifacts.
+description: Plan template use kar ke implementation planning workflow execute karo aur design artifacts generate karo.
 ---
 
 ## User Input

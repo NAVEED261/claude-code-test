@@ -1,5 +1,5 @@
 ---
-description: Create or update the feature specification from a natural language feature description.
+description: Natural language feature description se feature specification banao ya update karo.
 ---
 
 ## User Input

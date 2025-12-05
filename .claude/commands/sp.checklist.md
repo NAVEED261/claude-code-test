@@ -1,5 +1,5 @@
 ---
-description: Generate a custom checklist for the current feature based on user requirements.
+description: User requirements ke base par current feature ke liye custom checklist generate karo.
 ---
 
 ## Checklist Purpose: "Unit Tests for English"

@@ -1,5 +1,5 @@
 ---
-description: Create or update the project constitution from interactive or provided principle inputs, ensuring all dependent templates stay in sync
+description: Interactive ya provided principle inputs se project constitution banao ya update karo, ye ensure karte hue ke sab dependent templates sync mein rahen.
 ---
 
 ## User Input

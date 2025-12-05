@@ -1,5 +1,5 @@
 ---
-description: Record an AI exchange as a Prompt History Record (PHR) for learning and traceability.
+description: AI exchange ko Prompt History Record (PHR) ke taur par record karo learning aur traceability ke liye.
 ---
 
 # COMMAND: Record this AI exchange as a structured PHR artifact
